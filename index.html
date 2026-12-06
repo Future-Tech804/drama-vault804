@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DRAMA VAULT | Pakistani Entertainment</title>
+
+<style>
+:root {
+  --bg: #080810;
+  --card: #151522;
+  --purple: #9b5cff;
+  --pink: #ff4fa3;
+  --text: #ffffff;
+  --muted: #aaaabd;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+}
+
+header {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #10101b;
+  border-bottom: 1px solid #292039;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  color: var(--purple);
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: var(--pink);
+}
+
+.hero {
+  min-height: 530px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+    linear-gradient(90deg,#080810 5%,#080810cc 55%,#08081066),
+    url("https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.tag {
+  color: var(--pink);
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin-bottom: 18px;
+  font-weight: bold;
+}
+
+.hero h1 {
+  font-size: clamp(42px,7vw,76px);
+  line-height: 1.05;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--purple);
+}
+
+.hero p {
+  color: #d1d1dc;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.primary-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: linear-gradient(90deg,var(--purple),var(--pink));
+  border-radius: 7px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  padding: 55px 7%;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.section-heading h2 {
+  font-size: 27px;
+}
+
+.section-heading span {
+  color: var(--purple);
+}
+
+.search {
+  width: 100%;
+  background: #151522;
+  border: 1px solid #39304e;
+  border-radius: 9px;
+  padding: 15px;
+  color: white;
+  font-size: 15px;
+  margin-bottom: 30px;
+  outline: none;
+}
+
+.search:focus {
+  border-color: var(--purple);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 24px;
+}
+
+.drama-card {
+  background: var(--card);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #252337;
+  transition: .3s;
+}
+
+.drama-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--purple);
+}
+
+.poster {
+  width: 100%;
+  height: 290px;
+  object-fit: cover;
+  display: block;
+}
+
+.info {
+  padding: 18px;
+}
+
+.info h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.info p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.watch-btn {
+  display: block;
+  text-align: center;
+  padding: 11px;
+  background: linear-gradient(90deg,var(--purple),var(--pink));
+  color: white;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+footer {
+  background: #10101b;
+  border-top: 1px solid #292039;
+  padding: 30px 7%;
+  text-align: center;
+  color: var(--muted);
+  line-height: 2;
+}
+
+footer strong {
+  color: var(--purple);
+}
+
+@media(max-width:600px) {
+  header {
+    padding: 0 5%;
+  }
+
+  nav a {
+    margin-left: 10px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 80px 6%;
+  }
+
+  .container {
+    padding: 40px 5%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">DRAMA VAULT</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#dramas">Dramas</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">PAKISTANI ENTERTAINMENT</div>
+    <h1>Stories Worth <span>Watching.</span></h1>
+    <p>
+      Discover Pakistani dramas, explore memorable stories
+      and find your next favourite show.
+    </p>
+    <a href="#dramas" class="primary-btn">Explore Dramas →</a>
+  </div>
+</section>
+
+<main class="container" id="dramas">
+
+  <div class="section-heading">
+    <h2>Trending <span>Dramas</span></h2>
+  </div>
+
+  <input
+    type="search"
+    class="search"
+    id="search"
+    placeholder="Search your favourite drama..."
+    oninput="searchDramas()"
+  >
+
+  <div class="grid" id="dramaGrid">
+
+    <article class="drama-card" data-name="Kabhi Main Kabhi Tum">
+      <img class="poster"
+        src="https://placehold.co/600x850/21142d/ffffff?text=Kabhi+Main+Kabhi+Tum"
+        alt="Kabhi Main Kabhi Tum poster">
+      <div class="info">
+        <h3>Kabhi Main Kabhi Tum</h3>
+        <p>Pakistani Drama</p>
+        <a class="watch-btn"
+          href="https://www.youtube.com/results?search_query=Kabhi+Main+Kabhi+Tum+official+episodes"
+          target="_blank" rel="noopener">Watch Episodes ↗</a>
+      </div>
+    </article>
+
+    <article class="drama-card" data-name="Mann Jogi">
+      <img class="poster"
+        src="https://placehold.co/600x850/21142d/ffffff?text=Mann+Jogi"
+        alt="Mann Jogi poster">
+      <div class="info">
+        <h3>Mann Jogi</h3>
+        <p>Pakistani Drama</p>
+        <a class="watch-btn"
+          href="https://www.youtube.com/results?search_query=Mann+Jogi+official+episodes"
+          target="_blank" rel="noopener">Watch Episodes ↗</a>
+      </div>
+    </article>
+
+    <article class="drama-card" data-name="Jafaa">
+      <img class="poster"
+        src="https://placehold.co/600x850/21142d/ffffff?text=Jafaa"
+        alt="Jafaa poster">
+      <div class="info">
+        <h3>Jafaa</h3>
+        <p>Pakistani Drama</p>
+        <a class="watch-btn"
+          href="https://www.youtube.com/results?search_query=Jafaa+official+episodes"
+          target="_blank" rel="noopener">Watch Episodes ↗</a>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer>
+  <strong>DRAMA VAULT</strong><br>
+  Your World of Stories.<br>
+  © 2026 Drama Vault
+</footer>
+
+<script>
+function searchDramas() {
+  const query = document.getElementById("search").value.toLowerCase();
+
+  document.querySelectorAll(".drama-card").forEach(card => {
+    card.style.display = card.dataset.name.toLowerCase().includes(query)
+      ? "block"
+      : "none";
+  });
+}
+</script>
+
+</body>
+</html>
