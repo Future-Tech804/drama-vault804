@@ -5,159 +5,488 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>DRAMA VAULT | Pakistani Dramas</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{background:#090909;color:#fff;font-family:Arial,sans-serif}
-header{height:75px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#111;position:sticky;top:0;z-index:10;border-bottom:1px solid #292015}
-.logo{font-size:25px;font-weight:900;letter-spacing:2px;color:#e7bd68}
-.logo span{color:#e43b35}
-nav a{color:#eee;text-decoration:none;margin-left:25px;font-size:14px}
-nav a:hover{color:#e7bd68}
-.hero{min-height:490px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#080808 15%,rgba(0,0,0,.8) 55%,rgba(0,0,0,.2)),url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600') center/cover}
-.hero-content{max-width:570px}
-.tag{color:#e7bd68;letter-spacing:4px;font-size:12px;font-weight:bold}
-h1{font-size:58px;margin:18px 0;line-height:1.05}
-h1 span{color:#e7bd68}
-.hero p{color:#ccc;line-height:1.7;margin-bottom:25px}
-.btn{display:inline-block;background:#a51e20;color:white;padding:14px 25px;text-decoration:none;border-radius:4px;font-weight:bold}
-.btn:hover{background:#d02b2b}
-section{padding:55px 7%}
-.section-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}
-.section-head h2{font-size:27px}
-.section-head h2 span{color:#e7bd68}
-.search{background:#171717;border:1px solid #393027;padding:12px 15px;color:white;border-radius:5px;width:230px;outline:none}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:24px}
-.card{background:#151515;border:1px solid #292929;border-radius:7px;overflow:hidden;transition:.3s}
-.card:hover{transform:translateY(-6px);border-color:#b38a45}
-.poster{height:285px;background:#242424;overflow:hidden}
-.poster img{width:100%;height:100%;object-fit:cover;transition:.4s}
-.card:hover img{transform:scale(1.05)}
-.card-info{padding:17px}
-.card h3{font-size:18px;margin-bottom:8px}
-.card p{color:#aaa;font-size:13px;margin-bottom:15px}
-.card a{display:block;text-align:center;background:#a51e20;color:white;padding:11px;text-decoration:none;border-radius:4px;font-size:13px;font-weight:bold}
-.card a:hover{background:#d02b2b}
-.categories{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:25px}
-.categories button{background:#171717;border:1px solid #393027;color:#ddd;padding:9px 16px;border-radius:20px;cursor:pointer}
-.categories button.active,.categories button:hover{background:#a51e20;color:white;border-color:#a51e20}
-.about{background:#111;text-align:center}
-.about p{color:#aaa;max-width:650px;margin:15px auto;line-height:1.8}
-footer{background:#050505;text-align:center;padding:28px;color:#777;border-top:1px solid #282015;font-size:13px}
-footer span{color:#e7bd68}
-@media(max-width:650px){
-header{padding:0 5%;height:65px}
-.logo{font-size:19px}
-nav a{margin-left:10px;font-size:12px}
-.hero{min-height:420px;padding:75px 7%}
-h1{font-size:43px}
-.section-head{align-items:flex-start;gap:15px;flex-direction:column}
-.search{width:100%}
-.poster{height:260px}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090909;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #111;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #292015;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: 900;
+  letter-spacing: 2px;
+  color: #e7bd68;
+}
+
+.logo span {
+  color: #e43b35;
+}
+
+nav a {
+  color: #eee;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #e7bd68;
+}
+
+.hero {
+  min-height: 490px;
+  padding: 100px 8%;
+  display: flex;
+  align-items: center;
+  background:
+  linear-gradient(90deg,#080808 15%,rgba(0,0,0,.8) 55%,rgba(0,0,0,.2)),
+  url('https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=1600')
+  center/cover;
+}
+
+.hero-content {
+  max-width: 570px;
+}
+
+.tag {
+  color: #e7bd68;
+  letter-spacing: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 58px;
+  margin: 18px 0;
+  line-height: 1.05;
+}
+
+h1 span {
+  color: #e7bd68;
+}
+
+.hero p {
+  color: #ccc;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.btn {
+  display: inline-block;
+  background: #a51e20;
+  color: white;
+  padding: 14px 25px;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #d02b2b;
+}
+
+section {
+  padding: 55px 7%;
+}
+
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.section-head h2 {
+  font-size: 27px;
+}
+
+.section-head h2 span {
+  color: #e7bd68;
+}
+
+.search {
+  background: #171717;
+  border: 1px solid #393027;
+  padding: 12px 15px;
+  color: white;
+  border-radius: 5px;
+  width: 230px;
+  outline: none;
+}
+
+.categories {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 25px;
+}
+
+.categories button {
+  background: #171717;
+  border: 1px solid #393027;
+  color: #ddd;
+  padding: 9px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.categories button.active,
+.categories button:hover {
+  background: #a51e20;
+  color: white;
+  border-color: #a51e20;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(210px,1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #151515;
+  border: 1px solid #292929;
+  border-radius: 7px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: #b38a45;
+}
+
+.poster {
+  height: 285px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.poster h2 {
+  font-family: Georgia, serif;
+  letter-spacing: 2px;
+  line-height: 1.3;
+  text-shadow: 0 3px 12px #000;
+}
+
+.poster-mitti {
+  background:
+  linear-gradient(145deg,rgba(20,10,5,.3),rgba(0,0,0,.6)),
+  linear-gradient(145deg,#38251c,#a35c32);
+  color: #f5d8a0;
+}
+
+.poster-parizaad {
+  background:
+  linear-gradient(145deg,rgba(0,0,0,.2),rgba(0,0,0,.6)),
+  linear-gradient(145deg,#101b2d,#496a8b);
+  color: #e8d7b5;
+}
+
+.poster-mere {
+  background:
+  linear-gradient(145deg,rgba(0,0,0,.2),rgba(0,0,0,.6)),
+  linear-gradient(145deg,#35151c,#9d3946);
+  color: #f4d6c2;
+}
+
+.card-info {
+  padding: 17px;
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.coming-soon {
+  display: block;
+  text-align: center;
+  background: #292016;
+  color: #e7bd68;
+  border: 1px solid #8c6937;
+  padding: 11px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+#empty {
+  display: none;
+  color: #aaa;
+  margin-top: 25px;
+}
+
+.about {
+  background: #111;
+  text-align: center;
+}
+
+.about h2 {
+  margin-top: 15px;
+}
+
+.about p {
+  color: #aaa;
+  max-width: 650px;
+  margin: 15px auto;
+  line-height: 1.8;
+}
+
+footer {
+  background: #050505;
+  text-align: center;
+  padding: 28px;
+  color: #777;
+  border-top: 1px solid #282015;
+  font-size: 13px;
+}
+
+footer span {
+  color: #e7bd68;
+}
+
+@media(max-width:650px) {
+  header {
+    padding: 0 5%;
+    height: 65px;
+  }
+
+  .logo {
+    font-size: 19px;
+  }
+
+  nav a {
+    margin-left: 10px;
+    font-size: 12px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 75px 7%;
+  }
+
+  h1 {
+    font-size: 43px;
+  }
+
+  .section-head {
+    align-items: flex-start;
+    gap: 15px;
+    flex-direction: column;
+  }
+
+  .search {
+    width: 100%;
+  }
+
+  .poster {
+    height: 260px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">DRAMA <span>VAULT</span></div>
-<nav>
-<a href="#home">Home</a>
-<a href="#dramas">Dramas</a>
-<a href="#about">About</a>
-</nav>
+  <div class="logo">DRAMA <span>VAULT</span></div>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#dramas">Dramas</a>
+    <a href="#about">About</a>
+  </nav>
 </header>
 
 <div class="hero" id="home">
-<div class="hero-content">
-<div class="tag">PAKISTANI ENTERTAINMENT</div>
-<h1>Stories Worth <span>Watching.</span></h1>
-<p>Discover Pakistani dramas, explore unforgettable stories and find your next favourite show.</p>
-<a href="#dramas" class="btn">EXPLORE DRAMAS</a>
-</div>
+  <div class="hero-content">
+    <div class="tag">PAKISTANI ENTERTAINMENT</div>
+
+    <h1>Stories Worth <span>Watching.</span></h1>
+
+    <p>
+      Discover Pakistani dramas, explore unforgettable stories
+      and find your next favourite show.
+    </p>
+
+    <a href="#dramas" class="btn">EXPLORE DRAMAS</a>
+  </div>
 </div>
 
 <section id="dramas">
-<div class="section-head">
-<h2>Trending <span>Dramas</span></h2>
-<input class="search" id="search" type="text" placeholder="Search dramas...">
-</div>
 
-<div class="categories">
-<button class="active" data-filter="all">All</button>
-<button data-filter="romance">Romance</button>
-<button data-filter="family">Family</button>
-<button data-filter="drama">Drama</button>
-</div>
+  <div class="section-head">
+    <h2>Featured <span>Dramas</span></h2>
 
-<div class="grid" id="dramaGrid">
+    <input
+      class="search"
+      id="search"
+      type="text"
+      placeholder="Search dramas..."
+    >
+  </div>
 
-<div class="card" data-category="romance">
-<div class="poster"><img src="https://placehold.co/400x550/241516/e7bd68?text=Kabhi+Main+Kabhi+Tum" alt="Kabhi Main Kabhi Tum"> alt="Kabhi Main Kabhi Tum"></div>
-<div class="card-info">
-<h3>Kabhi Main Kabhi Tum</h3>
-<p>Romance · Pakistani Drama</p>
-<a href="https://www.youtube.com/results?search_query=Kabhi+Main+Kabhi+Tum+official+full+episodes+ARY+Digital" target="_blank" rel="noopener">WATCH EPISODES</a>
-</div>
-</div>
+  <div class="categories">
+    <button class="active" data-filter="all">All</button>
+    <button data-filter="romance">Romance</button>
+    <button data-filter="family">Family</button>
+    <button data-filter="drama">Drama</button>
+  </div>
 
-<div class="card" data-category="drama">
-<div class="poster"><img src="https://placehold.co/400x550/171b25/e7bd68?text=Mann+Jogi" alt="Mann Jogi"></div>
-<div class="card-info">
-<h3>Mann Jogi</h3>
-<p>Drama · Pakistani Drama</p>
-<a href="https://www.youtube.com/results?search_query=Mann+Jogi+official+full+episodes+Hum+TV" target="_blank" rel="noopener">WATCH EPISODES</a>
-</div>
-</div>
+  <div class="grid" id="dramaGrid">
 
-<div class="card" data-category="family">
-<div class="poster"><img src="https://placehold.co/400x550/281b19/e7bd68?text=Jafaa" alt="Jafaa"></div>
-<div class="card-info">
-<h3>Jafaa</h3>
-<p>Family · Pakistani Drama</p>
-<a href="https://www.youtube.com/results?search_query=Jafaa+official+full+episodes+Hum+TV" target="_blank" rel="noopener">WATCH EPISODES</a>
-</div>
-</div>
+    <div class="card" data-category="drama">
+      <div class="poster poster-mitti">
+        <h2 style="font-size:34px;">
+          MITTI<br>DE<br>BAWAY
+        </h2>
+      </div>
 
-</div>
-<p id="empty" style="display:none;color:#aaa;margin-top:25px">No dramas found.</p>
+      <div class="card-info">
+        <h3>Mitti De Baway</h3>
+        <p>Pakistani Drama</p>
+        <span class="coming-soon">COMING SOON</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="drama">
+      <div class="poster poster-parizaad">
+        <h2 style="font-size:43px;">
+          PARIZAAD
+        </h2>
+      </div>
+
+      <div class="card-info">
+        <h3>Parizaad</h3>
+        <p>Pakistani Drama</p>
+        <span class="coming-soon">COMING SOON</span>
+      </div>
+    </div>
+
+    <div class="card" data-category="romance">
+      <div class="poster poster-mere">
+        <h2 style="font-size:31px;">
+          MERE PAAS<br>TUM HO
+        </h2>
+      </div>
+
+      <div class="card-info">
+        <h3>Mere Paas Tum Ho</h3>
+        <p>Romance · Pakistani Drama</p>
+        <span class="coming-soon">COMING SOON</span>
+      </div>
+    </div>
+
+  </div>
+
+  <p id="empty">No dramas found.</p>
+
 </section>
 
 <section class="about" id="about">
-<div class="tag">WELCOME TO DRAMA VAULT</div>
-<h2 style="margin-top:15px">Your World of <span style="color:#e7bd68">Stories.</span></h2>
-<p>Explore Pakistani entertainment in one place. Discover dramas and find links to official episodes from their broadcasters.</p>
+
+  <div class="tag">WELCOME TO DRAMA VAULT</div>
+
+  <h2>
+    Your World of
+    <span style="color:#e7bd68;">Stories.</span>
+  </h2>
+
+  <p>
+    Explore Pakistani entertainment in one place.
+    Discover dramas and find your favourite stories.
+    Official episode links will be added soon.
+  </p>
+
 </section>
 
 <footer>
-© 2026 <span>DRAMA VAULT</span> · Made for drama lovers.
+  © 2026 <span>DRAMA VAULT</span> · Made for drama lovers.
 </footer>
 
 <script>
-const search=document.getElementById('search');
-const cards=[...document.querySelectorAll('.card')];
-const buttons=[...document.querySelectorAll('.categories button')];
-let category='all';
+const search = document.getElementById('search');
 
-function filterDramas(){
-const term=search.value.toLowerCase();
-let visible=0;
-cards.forEach(card=>{
-const matchName=card.innerText.toLowerCase().includes(term);
-const matchCategory=category==='all'||card.dataset.category===category;
-card.style.display=matchName&&matchCategory?'':'none';
-if(matchName&&matchCategory)visible++;
-});
-document.getElementById('empty').style.display=visible?'none':'block';
+const cards = [...document.querySelectorAll('.card')];
+
+const buttons = [
+  ...document.querySelectorAll('.categories button')
+];
+
+let category = 'all';
+
+function filterDramas() {
+  const term = search.value.toLowerCase();
+
+  let visible = 0;
+
+  cards.forEach(card => {
+    const matchName =
+      card.innerText.toLowerCase().includes(term);
+
+    const matchCategory =
+      category === 'all' ||
+      card.dataset.category === category;
+
+    const show = matchName && matchCategory;
+
+    card.style.display = show ? '' : 'none';
+
+    if (show) visible++;
+  });
+
+  document.getElementById('empty').style.display =
+    visible ? 'none' : 'block';
 }
-search.addEventListener('input',filterDramas);
-buttons.forEach(button=>{
-button.addEventListener('click',()=>{
-buttons.forEach(b=>b.classList.remove('active'));
-button.classList.add('active');
-category=button.dataset.filter;
-filterDramas();
-});
+
+search.addEventListener('input', filterDramas);
+
+buttons.forEach(button => {
+  button.addEventListener('click', () => {
+
+    buttons.forEach(b => b.classList.remove('active'));
+
+    button.classList.add('active');
+
+    category = button.dataset.filter;
+
+    filterDramas();
+  });
 });
 </script>
+
 </body>
 </html>
